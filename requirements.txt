@@ -1,0 +1,10 @@
+requests
+beautifulsoup4
+lxml
+pandas
+tenacity
+python-dotenv
+pyyaml
+loguru
+pre-commit
+pytest
